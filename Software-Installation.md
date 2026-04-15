@@ -26,6 +26,7 @@ Failure to create this snapshot and provide proof will result in a **15-point re
 
 * Take a screenshot of the snapshot(s) you created
 * OR include the existing Day 1 snapshot
+<img width="776" height="297" alt="image" src="https://github.com/user-attachments/assets/84761901-3de6-489f-843b-18f32afd2c5e" />
 
 ---
 
