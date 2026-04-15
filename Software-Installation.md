@@ -26,7 +26,7 @@ Failure to create this snapshot and provide proof will result in a **15-point re
 
 * Take a screenshot of the snapshot(s) you created
 * OR include the existing Day 1 snapshot
-<img width="776" height="297" alt="image" src="https://github.com/user-attachments/assets/84761901-3de6-489f-843b-18f32afd2c5e" />
+<img width="777" height="305" alt="image" src="https://github.com/user-attachments/assets/cb6313a4-a3f8-4912-91a4-155db92a05ae" />
 
 ---
 
@@ -90,6 +90,7 @@ tree /home/student
 
 * Capture the output of the `tree` command
 * Try to fit it into one screenshot (adjust zoom if needed)
+<img width="927" height="562" alt="image" src="https://github.com/user-attachments/assets/3fbf0942-90a9-4fe4-8d84-884219a97566" />
 
 ---
 
@@ -141,6 +142,7 @@ Run:
 ```bash
 git config --list
 ```
+<img width="927" height="580" alt="image" src="https://github.com/user-attachments/assets/f5f594a2-b390-4c78-865c-698fc8608598" />
 
 Take a screenshot showing:
 
