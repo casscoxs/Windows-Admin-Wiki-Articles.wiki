@@ -68,42 +68,49 @@ Common uses:
 ```bash
 sudo systemctl stop cups
 ```
+<img width="886" height="47" alt="image" src="https://github.com/user-attachments/assets/5cbb2433-1183-483d-82c0-0c6f980bef11" />
 
 ### Check service status
 
 ```bash
 systemctl status cups
 ```
+<img width="885" height="381" alt="image" src="https://github.com/user-attachments/assets/31fa71f4-84da-48a3-9407-b7f044f2a7e5" />
 
 ### Start the cups service
 
 ```bash
 sudo systemctl start cups
 ```
+<img width="727" height="25" alt="image" src="https://github.com/user-attachments/assets/5456df02-2399-497b-b77c-eddff6c4b54f" />
 
 ### Check if the service is active
 
 ```bash
 systemctl is-active cups
 ```
+<img width="886" height="38" alt="image" src="https://github.com/user-attachments/assets/28ccb833-6eff-41b5-8d6f-bf9899a4b87e" />
 
 ### Restart the service
 
 ```bash
 sudo systemctl restart cups
 ```
+<img width="832" height="26" alt="image" src="https://github.com/user-attachments/assets/34d09e7e-abab-425f-9d25-a0af776745b3" />
 
 ### Enable service on boot
 
 ```bash
 sudo systemctl enable cups
 ```
+<img width="887" height="87" alt="image" src="https://github.com/user-attachments/assets/dace1c44-a6ef-45f1-813b-62d332f2fa4e" />
 
 ### Disable service on boot
 
 ```bash
 sudo systemctl disable cups
 ```
+<img width="886" height="173" alt="image" src="https://github.com/user-attachments/assets/fe3f370b-3820-4d69-a71c-1e6091af6325" />
 
 ---
 
@@ -147,6 +154,7 @@ sudo nano /etc/systemd/system/git-daemon.service
 Save and exit:
 
 * `Ctrl + X` → `Y` → `Enter`
+<img width="890" height="528" alt="image" src="https://github.com/user-attachments/assets/0db77ac8-da75-4da1-8ddf-7030e3da82f9" />
 
 ---
 
@@ -162,6 +170,7 @@ sudo systemctl start git-daemon
 ```bash
 systemctl status git-daemon
 ```
+<img width="888" height="200" alt="image" src="https://github.com/user-attachments/assets/c64be662-0777-4bd3-8e17-6dd6774873d3" />
 
 ---
 
@@ -196,6 +205,7 @@ kill <PID>
 Replace `<PID>` with the process ID from the previous command.
 
 This should terminate the SSH session in the first terminal.
+<img width="887" height="80" alt="image" src="https://github.com/user-attachments/assets/b2e874a3-6384-4622-a67e-ec1210511742" />
 
 ---
 
