@@ -160,19 +160,14 @@ Use the `cups` service (or another service) to test each option:
 
 Ensure each option works correctly and displays success/failure messages.
 <img width="546" height="42" alt="image" src="https://github.com/user-attachments/assets/bfa725c2-c026-47d6-9ca7-c9f1f8d06595" />
-
 Option 1 ran successfully. 
 <img width="540" height="87" alt="image" src="https://github.com/user-attachments/assets/9c4b4ceb-b3b9-4700-9bd9-da78eca11d14" />
-
 Option 2 ran successfully.
 <img width="533" height="58" alt="image" src="https://github.com/user-attachments/assets/53c6ca9b-28ae-4107-8645-2af0aa4814dc" />
-
 Option 3 ran successfully.
 <img width="540" height="87" alt="image" src="https://github.com/user-attachments/assets/1bff7e81-69be-4d30-891f-1b0522f665ea" />
-
 Option 4 ran successfully.
 <img width="545" height="281" alt="image" src="https://github.com/user-attachments/assets/bffecc3b-7c44-426a-98c8-4628654ff8f4" />
-
 Option 5 ran successfully.
 
 ---
