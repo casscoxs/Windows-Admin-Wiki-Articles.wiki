@@ -1,2 +1,3 @@
-# Welcome to the Windows Admin wiki!
-This page is to help share some base level knowledge of Windows Administration with topics consisting of local system management configuration, group policy, Active Directory, Windows Domains, Windows Operating Systems, Window Application Management and Microsoft Server 2022.
+# Welcome to the Linux Admin wiki!
+This page is to help share some base level knowledge of Linux Administration and showcase advanced usage and basic administration of Unix/Linux systems, including management of files, users and processes, tools for editing and pattern matching, shell scripting, and software installation. <br>
+These skills were developed taking a Linux Systems Administration class at Northern Kentucky University.
